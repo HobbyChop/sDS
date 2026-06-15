@@ -57,6 +57,10 @@ decay, level, and pan, plus the master level for all of them.
 Pitch bend defaults to two semitones and honours the standard RPN bend-range
 message for wider ranges; note velocity sets loudness.
 
+Each channel can also glide between notes (portamento) and play shifted by up to
+two octaves; set GLIDE and OCTAVE in the LAB or over MIDI (CC 5 and CC 26). Glide
+is polyphonic, so chords slide too.
+
 ## Buttons
 
 - A: detect the cart
@@ -80,6 +84,8 @@ Performance
 - CC 1: Vibrato depth
 - CC 76: Vibrato rate (speed, not depth)
 - CC 77: Pitch sweep (64 = off, below sweeps down, above sweeps up)
+- CC 5: Portamento glide (0 = off, higher slides slower; works on chords too)
+- CC 26: Octave shift (per channel, two octaves down to two up)
 
 Envelope
 
