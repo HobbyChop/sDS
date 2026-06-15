@@ -5,7 +5,9 @@
 An mGB-style MIDI synthesizer for the Nintendo DS and DS Lite. Your DS
 becomes the instrument: send it MIDI from a keyboard, sequencer, or DAW
 through the mDS slot-2 cartridge, and it plays the notes on the DS sound chip
-with pulse, wave, noise, FM, and mic-sampler voices.
+with pulse, wave, noise, FM, and mic-sampler voices. See the [mDS - NDS MIDI Cart](https://github.com/HobbyChop/mDS), the
+baseline ROM the cart for adding MIDI capability to the NDS.
+
 
 Made by hobbychop.
 
